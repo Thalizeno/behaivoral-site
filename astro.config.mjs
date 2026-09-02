@@ -30,6 +30,15 @@ export default defineConfig({
 					},
 				],
 			},
+			
+		},
+				{
+			provider: fontProviders.google(),
+			name: 'Spectral',
+			cssVariable: '--font-spectral',
+			weights: [400, 500, 600],
+			styles: ['normal', 'italic'],
+			fallbacks: ['serif'],
 		},
 	],
 });
