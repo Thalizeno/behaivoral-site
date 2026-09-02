@@ -1,0 +1,77 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+interface Props {
+	title: string;
+	description: string;
+	eyebrow?: string;
+}
+
+const { title, description, eyebrow = 'Failure modes' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={title} description={description} />
+	</head>
+	<body>
+		<Header />
+		<main class="wide">
+			<section class="hero">
+				<p class="eyebrow">{eyebrow}</p>
+				<h1>{title}</h1>
+				<div class="body">
+					<slot />
+				</div>
+				<a href="/" class="lede-link">&larr; Back to overview</a>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	main.wide {
+		width: 100%;
+		max-width: 1100px;
+		margin: 0 auto;
+		padding: 6em 2em 8em 2em;
+	}
+	.hero {
+		max-width: 40rem;
+	}
+	.eyebrow {
+		font-size: 0.8rem;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: var(--accent);
+		margin: 0 0 2.5em 0;
+	}
+	.hero h1 {
+		font-size: clamp(2.2rem, 5vw, 3.4rem);
+		line-height: 1.1;
+		letter-spacing: -0.02em;
+		margin: 0 0 1.5rem 0;
+	}
+	.body {
+		font-size: 1.05rem;
+		color: rgb(var(--gray-dark));
+		margin: 0 0 3rem 0;
+	}
+	.body :global(p) {
+		margin: 0 0 1.2em 0;
+	}
+	.lede-link {
+		font-size: 0.95rem;
+		text-decoration: none;
+		border-bottom: 1px solid currentColor;
+		padding-bottom: 2px;
+	}
+
+	@media (max-width: 820px) {
+		main.wide { padding: 3em 1.2em 5em 1.2em; }
+	}
+</style>

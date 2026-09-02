@@ -78,8 +78,11 @@ These five categories are a framework from the owner's own research, based on th
 EDPS TechDispatch on human oversight. They are **parallel, not sequential** — the
 numbering in the current list is decorative only and can be dropped.
 
-The subpages do not exist yet. Links currently 404. They should be created as
-`.astro` files in `src/pages/` (e.g. `src/pages/cognition.astro`).
+The subpages now exist as bare stubs (`src/pages/failure-modes.astro`,
+`system-design.astro`, `cognition.astro`, `ai-teaming.astro`,
+`incentives.astro`, `means.astro`), all using `src/layouts/Section.astro`.
+Each just says "This page is still being written." — real content is still
+needed.
 
 The template's content collection (`src/content/blog/`) is unused so far but left
 in place for future writing.
@@ -89,14 +92,21 @@ in place for future writing.
 ## Current state of the files
 
 - `src/pages/index.astro` — hero + list of five modes, all copy is Lorem Ipsum
-- `src/components/Header.astro` — logo + two nav links (Writing, About)
-- `src/components/Footer.astro` — copyright line + LinkedIn icon (URL is still a
-  placeholder: `DITT-ANVÄNDARNAMN`)
+- `src/components/Header.astro` — logo + two nav links (Writing, About); now
+  shares the same 1100px max-width container as `main.wide` so edges align
+- `src/components/Footer.astro` — copyright line only. The LinkedIn icon was
+  removed (placeholder URL `DITT-ANVÄNDARNAMN` was never replaced with a real
+  one) — add it back once there's a real profile URL
+- `src/layouts/Section.astro` — new shared layout for simple text pages
+  (eyebrow + title + body + back link), used by the six framework pages below
 - `src/styles/global.css` — rewritten wholesale; the template's original was
   Bear Blog derived
-- `src/consts.ts` — **not yet updated**, still says "Astro Blog"
+- `src/consts.ts` — updated: title "Behaivoral", description is the hero
+  tagline
 - `public/robots.txt` — blocks Google-Extended, GPTBot, ClaudeBot, CCBot;
   allows everything else; points at sitemap
+- Atkinson font fully removed (astro.config.mjs, BaseHead.astro, and the
+  woff files under `src/assets/fonts/` are gone)
 
 ---
 
@@ -118,15 +128,21 @@ small eyebrow label, large statement, then a list. **The animated shader
 background was explicitly rejected.**
 
 **Concrete todo:**
-- Header is still 720px wide while `main` is 1100px — edges don't align
-- Logo size was just bumped from 28px to 40px, needs eyeballing
 - Real copy everywhere — Lorem Ipsum is likely a large part of why it feels dead
-- `src/consts.ts` title and description
-- Real LinkedIn URL in footer
-- Remove Atkinson entirely
-- Create the six subpages
+  (hero, mode blurbs, and the six stub pages all still need real writing)
+- Real LinkedIn URL, then add the icon back to `Footer.astro` (removed for now)
 - Cloudflare bot rule blocking GPTBot/ClaudeBot/CCBot at network level
-  (robots.txt is the voluntary half; the network rule was never set up)
+  (robots.txt is the voluntary half; the network rule was never set up —
+  needs the Cloudflare dashboard, not something doable from the CLI alone)
+- `src/pages/about.astro` still uses the template's `BlogPost.astro` layout
+  with a hero image and Lorem Ipsum — inconsistent with the site's text-first,
+  no-images direction. Not touched yet since it wasn't in scope.
+
+**Done since the first handover:**
+- Header/main width alignment fixed
+- Atkinson removed entirely
+- `src/consts.ts` updated
+- Six subpages created as stubs (see above)
 
 ---
 

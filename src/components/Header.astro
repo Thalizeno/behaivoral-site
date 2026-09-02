@@ -16,13 +16,15 @@ import HeaderLink from './HeaderLink.astro';
 <style>
 	header {
 		margin: 0;
-		padding: 0 1em;
 		background: none;
 	}
 	nav {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
+		max-width: 1100px;
+		margin: 0 auto;
+		padding: 0 2em;
 	}
 	.logo {
 		display: flex;
@@ -42,5 +44,9 @@ import HeaderLink from './HeaderLink.astro';
 	}
 	nav a.active {
 		border-bottom-color: var(--accent);
+	}
+
+	@media (max-width: 820px) {
+		nav { padding: 0 1.2em; }
 	}
 </style>
