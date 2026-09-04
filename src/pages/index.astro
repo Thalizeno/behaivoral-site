@@ -5,12 +5,11 @@ import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const modes = [
-	{ title: 'Introduction', href: '/failure-modes', blurb: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.' },
-	{ title: 'System Design', href: '/system-design', blurb: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.' },
-	{ title: 'Cognition', href: '/cognition', blurb: 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.' },
-	{ title: 'AI Teaming', href: '/ai-teaming', blurb: 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.' },
-	{ title: 'Incentives', href: '/incentives', blurb: 'Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia.' },
-	{ title: 'Means', href: '/means', blurb: 'Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium.' },
+	{ title: 'Introduction', href: '/failure-modes', blurb: 'Why does human oversight fail?' },
+	{ title: 'System Design', href: '/system-design', blurb: 'What if the system is wrong in ways nobody can see?' },
+	{ title: 'Cognition', href: '/cognition', blurb: 'Is anyone really reading the output?' },
+	{ title: 'AI Teaming', href: '/ai-teaming', blurb: 'Does adding a human help?' },
+	{ title: 'Organisational conditions', href: '/organisational-conditions', blurb: 'Can the operator override, and what does it cost them?' },
 ];
 ---
 
@@ -23,11 +22,16 @@ const modes = [
 		<Header />
 		<main class="wide">
 			<section class="hero">
-				<h1>Human oversight of AI<br />rarely works the way<br />it is written down.</h1>
+				<h1>A human reviews the output.<br />Whether that is oversight,<br />well, that depends.</h1>
 				<p class="lede">
-					Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-					incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-					nostrud exercitation.
+					The EU AI Act will require human oversight of high risk systems. But putting a
+					person in front of an output is not the same as having oversight, and there is a
+					good deal of evidence that people are not naturally good at reviewing what an
+					automated system produces.
+				</p>
+				<p class="lede">
+					I've grouped the ways oversight breaks down into five areas, from how the system
+					is built to what it costs the person doing the reviewing.
 				</p>
 			</section>
 
@@ -79,7 +83,10 @@ const modes = [
 		max-width: 32rem;
 		font-size: 1.05rem;
 		color: rgb(var(--gray-dark));
-		margin: 0;
+		margin: 0 0 1em 0;
+	}
+	.lede:last-child {
+		margin-bottom: 0;
 	}
 
 	.modes {

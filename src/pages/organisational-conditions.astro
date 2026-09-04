@@ -1,0 +1,41 @@
+---
+import Section from '../layouts/Section.astro';
+---
+
+<Section
+	title="Organisational conditions"
+	description="One of five failure-mode categories in the Behaivoral framework for human oversight of AI systems."
+>
+	<h2>Means</h2>
+	<p>
+		Environments that don't allow enough time for reviewing results limit the extent to which
+		review can take place at all. Roles without the authority to decide or override automated
+		decisions, or a general attitude that discourages overrides, affect the ability to correct
+		incorrect system output. Operators may also lack access to the material they would need to
+		judge a recommendation, or any way to check it against something.
+	</p>
+
+	<h2>Incentives</h2>
+	<p>
+		In an ideal (decision-making) world, an operator of a system shares the same values that the
+		system was designed and intended for. However, they're also influenced by organisational
+		values, performance targets, and goals.
+	</p>
+	<p>
+		Take an HR system that produces a selection of applicants fully aligned with criteria deemed
+		to represent a fair selection. There's still nothing to say that company incentives and the
+		operator's own biases don't conflict with that selection, in which case it might be
+		overridden. In other cases both the system and the operator might be biased in the same
+		direction, which leads to no correction of biased selection being made.
+	</p>
+	<p>
+		There might also be personal risks to the operator in overriding a system's output whether
+		they're right or wrong. Carefully examining all system outputs requires more time, and they
+		might be measured on throughput. Overrides often have to be documented, which will be
+		visible if someone goes through the results. If the results are bad the person who departed
+		from the recommendations might be held responsible, while sticking to them shifts at least
+		some of the blame to the system. Even in the most friendly and supportive organisation,
+		people are generally reluctant to be seen to be wrong, which adds an additional obstacle to
+		correcting system output.
+	</p>
+</Section>
