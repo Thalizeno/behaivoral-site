@@ -1,18 +1,27 @@
 ---
-const today = new Date();
 ---
 
-<footer>
-	<p>&copy; {today.getFullYear()} Natalia Mekras</p>
+<footer class="container site-footer">
+	<span>Behaivoral · Berlin</span>
+	<span class="links">
+		<a href="/impressum">Impressum</a>
+		<a href="/privacy">Privacy</a>
+	</span>
 </footer>
+
 <style>
-	footer {
-		padding: 2em 1em 6em 1em;
-		color: rgb(var(--gray));
-		text-align: center;
+	.site-footer {
+		padding-top: 32px;
+		padding-bottom: 32px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 24px;
+		justify-content: space-between;
+		font-size: 14px;
+		color: var(--muted);
 	}
-	footer p {
-		margin: 0;
-		font-size: 0.9em;
+	.links {
+		display: flex;
+		gap: 24px;
 	}
 </style>

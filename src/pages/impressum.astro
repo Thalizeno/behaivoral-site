@@ -1,0 +1,24 @@
+---
+import Page from '../layouts/Page.astro';
+import { EMAIL } from '../consts';
+---
+
+<Page title="Impressum" description="Legal notice for behaivoral.com">
+	<h2>Angaben gemäß § 5 DDG</h2>
+	<p>
+		Natalia Mekras<br />
+		Behaivoral<br />
+		[Street and number]<br />
+		[Postcode] Berlin<br />
+		Germany
+	</p>
+
+	<h2>Kontakt</h2>
+	<p>E-Mail: <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+
+	<h2>Berufsbezeichnung</h2>
+	<p>Beratende Informatikerin (freiberuflich)</p>
+
+	<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+	<p>Natalia Mekras, address as above</p>
+</Page>

@@ -1,0 +1,42 @@
+---
+import Page from '../layouts/Page.astro';
+import { EMAIL } from '../consts';
+---
+
+<Page title="Privacy" description="Privacy policy for behaivoral.com">
+	<p>
+		This site collects as little as possible. There are no cookies, no analytics, no tracking and
+		no contact forms. Fonts and images are served from this domain, so your browser does not contact
+		third parties such as Google when you visit.
+	</p>
+
+	<h2>Who is responsible</h2>
+	<p>
+		Natalia Mekras, Behaivoral, address as in the <a href="/impressum">Impressum</a>.<br />
+		E-mail: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+	</p>
+
+	<h2>Hosting</h2>
+	<p>
+		The site is delivered by Cloudflare, Inc. When you visit, Cloudflare necessarily processes
+		technical data such as your IP address, the page requested, the time and your browser type, in
+		order to deliver the site and protect it from abuse. The legal basis is our legitimate interest in
+		running a secure website (Art. 6(1)(f) GDPR). Cloudflare is certified under the EU–US Data Privacy
+		Framework. More information: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.
+	</p>
+
+	<h2>E-mail</h2>
+	<p>
+		If you write to me, I use your e-mail address and what you write only to answer you and, if we
+		work together, for that engagement (Art. 6(1)(b) and (f) GDPR). E-mail is hosted by Fastmail. I
+		delete correspondence when it is no longer needed, unless I am legally required to keep it.
+	</p>
+
+	<h2>Your rights</h2>
+	<p>
+		You have the right to access, correct or delete your data, to restrict or object to its
+		processing, and to data portability. Write to the address above. You can also complain to a data
+		protection authority, for example the Berliner Beauftragte für Datenschutz und
+		Informationsfreiheit.
+	</p>
+</Page>

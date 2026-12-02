@@ -1,121 +1,137 @@
 :root {
-	--accent: #C74E2B;
-	--accent-dark: #A03E20;
-	--black: 28, 26, 23;
-	--gray: 110, 105, 98;
-	--gray-light: 226, 222, 215;
-	--gray-dark: 60, 56, 51;
-	--gray-gradient: transparent, transparent;
-	--bg: #FDFCFA;
+	--font-heading: 'Fjalla One', 'Arial Narrow', sans-serif;
+	--font-body: 'Inter', system-ui, sans-serif;
+	--bg: #fdfcf9;
+	--ink: #141414;
+	--black: #100f0c; /* tuned so the textured black matches the illustrations (#161613) */
+	--text-soft: #333;
+	--muted: #5c5c5c;
+	--line: #e8e4dc;
+	--blue: #1b3494;
+	--yellow: #e8b53a;
+	--offers-bg: #fcfbf8;
+	--paper-btn: #eee6d8;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
 }
 
 body {
-	background: var(--bg);
-	font-family: var(--font-spectral);
-	font-size: 18px;
-	line-height: 1.65;
-	color: rgb(var(--black));
 	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: var(--font-body);
+	font-size: 17px;
+	line-height: 1.55;
 	-webkit-font-smoothing: antialiased;
-}
-
-main {
-	width: 720px;
-	max-width: calc(100% - 2em);
-	margin: auto;
-	padding: 4em 1em;
-	background: none;
-	box-shadow: none;
-}
-
-h1, h2, h3, h4, h5, h6 {
-	margin: 0 0 0.5rem 0;
-	color: rgb(var(--black));
-	font-family: var(--font-spectral);
-	font-weight: 500;
-	line-height: 1.2;
-	letter-spacing: -0.01em;
-}
-h1 { font-size: 2.5em; }
-h2 { font-size: 1.9em; }
-h3 { font-size: 1.5em; }
-h4 { font-size: 1.25em; }
-h5 { font-size: 1.1em; }
-
-nav a {
-	font-family: var(--font-spectral);
-}
-
-strong, b {
-	font-weight: 600;
-}
-
-a {
-	color: var(--accent);
-	text-underline-offset: 0.2em;
-}
-a:hover {
-	color: var(--accent-dark);
-}
-
-p {
-	margin-bottom: 1.2em;
-}
-.prose p {
-	margin-bottom: 1.6em;
 }
 
 img {
 	max-width: 100%;
 	height: auto;
+	display: block;
 }
 
-code {
-	padding: 2px 5px;
-	background-color: rgb(var(--gray-light));
-	border-radius: 2px;
-	font-size: 0.9em;
+a {
+	color: var(--ink);
 }
-pre {
-	padding: 1.5em;
-	overflow-x: auto;
-}
-pre > code {
-	all: unset;
+a:hover {
+	color: #555;
 }
 
-blockquote {
-	border-left: 2px solid var(--accent);
-	padding: 0 0 0 1.2em;
+h1,
+h2,
+h3 {
+	font-family: var(--font-heading);
+	font-weight: 400;
 	margin: 0;
-	font-size: 1.1em;
 }
 
-hr {
-	border: none;
-	border-top: 1px solid rgb(var(--gray-light));
-	margin: 3em 0;
-}
-
-table { width: 100%; }
-textarea { width: 100%; font-size: 16px; }
-input { font-size: 16px; }
-
-@media (max-width: 720px) {
-	body { font-size: 17px; }
-	main { padding: 2em 1em; }
-	h1 { font-size: 2em; }
-}
-
-.sr-only {
-	border: 0;
-	padding: 0;
+p {
 	margin: 0;
-	position: absolute !important;
-	height: 1px;
-	width: 1px;
-	overflow: hidden;
-	clip: rect(1px, 1px, 1px, 1px);
-	clip-path: inset(50%);
-	white-space: nowrap;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding-left: 32px;
+	padding-right: 32px;
+}
+@media (max-width: 560px) {
+	.container {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+}
+
+.eyebrow {
+	font-size: 14px;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--muted);
+}
+
+.source {
+	font-size: 14px;
+	color: var(--muted);
+}
+.source a {
+	color: var(--muted);
+}
+
+/* Paper textures: small tiles blended into the colour underneath. */
+.tex-blue {
+	background-color: var(--blue);
+	background-image: url('/images/tex-overlay.jpg');
+	background-blend-mode: overlay;
+}
+.tex-light {
+	background-color: var(--offers-bg);
+	background-image: url('/images/tex-light.jpg');
+	background-blend-mode: multiply;
+}
+.tex-dark {
+	background-color: var(--black);
+	background-image: url('/images/tex-dark.jpg');
+	background-blend-mode: screen;
+}
+
+.btn {
+	display: inline-block;
+	text-decoration: none;
+	font-weight: 500;
+	padding: 16px 28px;
+}
+.btn-blue {
+	color: #fff;
+	background-color: var(--blue);
+	background-image: url('/images/tex-overlay.jpg');
+	background-blend-mode: overlay;
+}
+.btn-blue:hover {
+	color: #fff;
+	filter: brightness(1.12);
+}
+.btn-paper {
+	color: #161613;
+	background-color: var(--paper-btn);
+	background-image: url('/images/tex-light.jpg');
+	background-blend-mode: multiply;
+}
+.btn-paper:hover {
+	color: #161613;
+	filter: brightness(1.05);
+}
+
+:focus-visible {
+	outline: 2px solid var(--blue);
+	outline-offset: 3px;
 }
