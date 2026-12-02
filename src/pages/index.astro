@@ -9,16 +9,22 @@ const cases = [
 		title: 'An AI-assisted report to the Australian government (2025)',
 		summary:
 			'A Deloitte report contained AI-generated errors, including made-up references and a fabricated quote from a court judgment. They were not caught before delivery but by an outside academic afterwards, and Deloitte refunded part of its fee.',
+		source: 'The Register',
+		url: 'https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/',
 	},
 	{
 		title: 'The Dutch childcare benefits scandal',
 		summary:
 			'Caseworkers reviewed every application a risk model flagged – without being told why it was flagged. Tens of thousands of parents were wrongly accused of fraud.',
+		source: 'Amnesty International',
+		url: 'https://www.amnesty.org/en/documents/eur35/4686/2021/en/',
 	},
 	{
 		title: 'Live facial recognition in London',
 		summary:
 			'Police officers judged 26 of 42 system matches credible enough to stop people. Only 8 were confirmed correct – and a 14-year-old boy was held before anyone had checked the match.',
+		source: 'University of Essex',
+		url: 'https://repository.essex.ac.uk/24946/',
 	},
 ];
 
@@ -129,7 +135,7 @@ const offers = [
 						/>
 					</div>
 					<div class="cases-text">
-						<p class="eyebrow blue">Cases</p>
+						<p class="eyebrow blue">Documented cases</p>
 						<h2>Human in the loop?</h2>
 						<div class="carousel" data-carousel>
 							<div class="slides" aria-live="polite">
@@ -137,6 +143,7 @@ const offers = [
 									<article class="slide" data-slide hidden={i !== 0}>
 										<h3>{c.title}</h3>
 										<p>{c.summary}</p>
+										<a class="more" href={c.url}>Read more at {c.source} →</a>
 									</article>
 								))}
 							</div>
@@ -402,6 +409,10 @@ const offers = [
 	.slide p {
 		color: var(--text-soft);
 		min-height: 110px;
+	}
+	.more {
+		align-self: flex-start;
+		font-weight: 500;
 	}
 	.controls {
 		display: flex;
