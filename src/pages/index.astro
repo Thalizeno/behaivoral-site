@@ -58,14 +58,16 @@ const offers = [
 					<p class="eyebrow">Human review of AI output</p>
 					<h1>Adding a human reviewer is easy. Making the review work is not.</h1>
 					<p class="lede">
-						A human in the loop is the standard answer to AI risk, and it sounds reasonable. But
-						research shows that the human–AI combination often makes decisions worse than the AI on
-						its own. At the same time, you can't simply take the human out: someone has to be
-						accountable, and for high-risk systems the EU AI Act requires human oversight. So how do
-						you set up review that actually works?
+						Many organisations rely on a human to check AI output, and it makes intuitive sense. At the
+						same time, many worry that the review turns into rubber-stamping. Research gives them reason
+						to: people tend to follow the AI's advice even when it is wrong, and the human–AI combination
+						often does worse than the better of the two would on its own. Whether your oversight works is
+						not something you can assume. It is something you can find out – and design for.
 					</p>
 					<p class="source">
-						Source: <a href="https://doi.org/10.1038/s41562-024-02024-1">Vaccaro et al. 2024</a>
+						Sources:{' '}
+						<a href="https://doi.org/10.1038/s41562-024-02024-1">Vaccaro et al. 2024</a>{' · '}
+						<a href="https://doi.org/10.1177/0018720810376055">Parasuraman &amp; Manzey 2010</a>
 					</p>
 					<div class="actions">
 						<a class="btn btn-blue" href={`mailto:${EMAIL}`}>Get in touch</a>
@@ -114,8 +116,14 @@ const offers = [
 					<p>
 						Opaque output, competing priorities, unclear guidelines, and not least, the human brain’s
 						tendency to trust automated output more than it should, are all obstacles to meaningful
-						oversight. Setting up oversight that works means looking at where in the process a human
-						check can make a difference, and how to give the people doing it the best conditions.
+						oversight. The mistakes go both ways – following the AI when it is wrong and overruling it
+						when it is right – and usually happen without anyone noticing. How often that happens depends
+						partly on the conditions: how the work is divided, what reviewers are rewarded for and how
+						much time they have.
+					</p>
+					<p>
+						Setting up oversight that works means looking at where in the process a human check can make
+						a difference, and how to give the people doing it the conditions to do it well.
 					</p>
 					<p class="source">
 						Sources:{' '}
@@ -354,7 +362,7 @@ const offers = [
 		gap: 18px;
 		padding-top: 8px;
 	}
-	.stance-body p:first-child {
+	.stance-body p:not(.source) {
 		color: var(--text-soft);
 	}
 
