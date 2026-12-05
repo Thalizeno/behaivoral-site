@@ -140,17 +140,18 @@ p {
 @media print {
 	@page {
 		size: A4;
-		margin: 15mm;
+		margin: 14mm 0;
 	}
 	body {
 		font-size: 10pt;
 		line-height: 1.4;
 		background: #fff;
 	}
+	/* Side margins live on the content, so they survive a print dialog set to "no margins". */
 	.container {
 		max-width: none;
-		padding-left: 0;
-		padding-right: 0;
+		padding-left: 15mm;
+		padding-right: 15mm;
 	}
 	.tex-blue,
 	.tex-light,
