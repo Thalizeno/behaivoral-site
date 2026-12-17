@@ -109,6 +109,27 @@ const offers = [
 				</div>
 			</section>
 
+			<!-- Offers -->
+			<section id="offers" class="tex-light">
+				<div class="container offers">
+					<h2>How I can help</h2>
+					<div class="offer-grid">
+						{offers.map((o, i) => (
+							<article class="offer">
+								<p class="num">{i + 1}</p>
+								<h3>{o.name}</h3>
+								<p>{o.text}</p>
+							</article>
+						))}
+					</div>
+					<p class="pilot">
+						Scope is agreed together in a first conversation. I'm currently taking on a small number of
+						early engagements at a reduced rate, in exchange for feedback and permission to share
+						anonymised lessons.
+					</p>
+				</div>
+			</section>
+
 			<!-- Stance -->
 			<section class="container stance">
 				<h2>Human oversight is designed, not assigned.</h2>
@@ -174,27 +195,6 @@ const offers = [
 							</div>
 						</div>
 					</div>
-				</div>
-			</section>
-
-			<!-- Offers -->
-			<section id="offers" class="tex-light">
-				<div class="container offers">
-					<h2>How I can help</h2>
-					<div class="offer-grid">
-						{offers.map((o, i) => (
-							<article class="offer">
-								<p class="num">{i + 1}</p>
-								<h3>{o.name}</h3>
-								<p>{o.text}</p>
-							</article>
-						))}
-					</div>
-					<p class="pilot">
-						Scope is agreed together in a first conversation. I'm currently taking on a small number of
-						early engagements at a reduced rate, in exchange for feedback and permission to share
-						anonymised lessons.
-					</p>
 				</div>
 			</section>
 
