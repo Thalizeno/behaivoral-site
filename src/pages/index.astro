@@ -6,14 +6,14 @@ import { EMAIL, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const cases = [
 	{
-		title: 'The Dutch childcare benefits scandal (2013-2019)',
+		title: 'The Dutch childcare benefits scandal (2013‑2019)',
 		summary:
 			'Caseworkers reviewed every application a risk model flagged, without being told why it was flagged. Tens of thousands of parents were wrongly accused of fraud.',
 		source: 'Amnesty International',
 		url: 'https://www.amnesty.org/en/documents/eur35/4686/2021/en/',
 	},
 	{
-		title: 'Live facial recognition in London (2018-2019)',
+		title: 'Live facial recognition in London (2018‑2019)',
 		summary:
 			'Police officers judged 26 of 42 system matches credible enough to stop people. Only 8 were confirmed correct, and a 14-year-old boy was held before anyone had checked the match.',
 		source: 'University of Essex',
@@ -412,17 +412,24 @@ const offers = [
 		flex-direction: column;
 		gap: 18px;
 	}
+	/* All slides share one grid cell, so the carousel is as tall as the longest
+	   case and nothing below it moves when you click through. */
+	.slides {
+		display: grid;
+	}
+	.slide {
+		grid-area: 1 / 1;
+	}
 	.slide[hidden] {
-		display: none;
+		display: flex;
+		visibility: hidden;
 	}
 	.slide h3 {
 		font-size: clamp(1.6rem, 2.6vw, 2rem);
 		line-height: 1.15;
-		min-height: 2.3em;
 	}
 	.slide p {
 		color: var(--text-soft);
-		min-height: 110px;
 	}
 	.more {
 		align-self: flex-start;
@@ -607,7 +614,7 @@ const offers = [
 		.cases-text h2 { font-size: 18pt; }
 		.carousel { margin-top: 4pt; gap: 10pt; }
 		.slides { display: flex; flex-direction: column; gap: 10pt; }
-		.slide, .slide[hidden] { display: flex; gap: 3pt; break-inside: avoid; }
+		.slide, .slide[hidden] { display: flex; visibility: visible; grid-area: auto; gap: 3pt; break-inside: avoid; }
 		.slide h3 { font-size: 12pt; min-height: 0; }
 		.slide p { min-height: 0; }
 		.controls { display: none; }
