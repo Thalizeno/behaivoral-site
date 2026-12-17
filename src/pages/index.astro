@@ -50,6 +50,10 @@ const offers = [
 				<div class="hero-text">
 					<p class="eyebrow">Human review of AI output</p>
 					<h1>Adding a human reviewer is easy. Making the review work is not.</h1>
+					<p class="what">
+						I help organisations find out whether their human oversight of AI works, and what to change if
+						it doesn't.
+					</p>
 					<p class="lede">
 						Many organisations rely on a human to check AI output, and it makes intuitive sense. At the
 						same time, many worry that the review turns into rubber-stamping. Research gives them reason
@@ -268,8 +272,14 @@ const offers = [
 		flex-direction: column;
 		gap: 24px;
 	}
+	.what {
+		font-size: 22px;
+		font-weight: 500;
+		line-height: 1.4;
+		max-width: 640px;
+	}
 	.lede {
-		font-size: 20px;
+		font-size: 18px;
 		max-width: 640px;
 		color: var(--text-soft);
 	}
@@ -567,7 +577,8 @@ const offers = [
 	@media print {
 		h1 { font-size: 26pt; }
 		h2 { font-size: 18pt; }
-		.lede { font-size: 11.5pt; }
+		.what { font-size: 13pt; }
+		.lede { font-size: 11pt; }
 		.hero, .signs-inner, .stance, .cases, .offers, .about, .closing-inner {
 			padding-top: 14pt;
 			padding-bottom: 14pt;
